@@ -9,8 +9,12 @@
 </div>
 
 <div align="center">
+  <a href="https://404rajesh.github.io"><img src="https://img.shields.io/badge/Website-404rajesh.github.io-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"/></a>
   <a href="https://github.com/404rajesh"><img src="https://img.shields.io/badge/GitHub-404rajesh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/404rajesh"><img src="https://img.shields.io/badge/LinkedIn-404rajesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://huggingface.co/404rajesh"><img src="https://img.shields.io/badge/Hugging%20Face-404rajesh-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+  <a href="https://x.com/_404rajesh"><img src="https://img.shields.io/badge/X-@__404rajesh-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://www.instagram.com/_404rajesh/"><img src="https://img.shields.io/badge/Instagram-@__404rajesh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:mail.404rajesh@gmail.com"><img src="https://img.shields.io/badge/Email-mail.404rajesh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=404rajesh&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
 </div>
@@ -21,17 +25,19 @@
 
 ```python
 class RajeshKumarJha:
+    handle     = "404rajesh"
     role       = "Executive-Technical (AI/ML) — R&D"
     education  = "B.Tech, AI & Data Science — GGSIPU, Delhi (2022–2026)"
     location   = "Delhi, India 🇮🇳"
-    focus      = ["Computer Vision", "Deep Learning", "Detection Systems"]
+    focus      = ["Computer Vision", "Deep Learning", "Detection Systems", "Cybersecurity"]
     currently  = "Building production AI/ML inspection & detection systems"
     motto      = "A model that never ships is just an experiment."
 ```
 
 - 🔭 Working in **R&D** on real-world **computer vision** systems — detection, inspection and deployment
-- 🎓 Final-year **B.Tech (AI & Data Science)** at GGSIPU, Delhi
+- 🎓 **B.Tech (AI & Data Science)**, GGSIPU, Delhi (2022–2026)
 - 🧠 I care about the full pipeline: **data → training → evaluation → FastAPI deployment**
+- 🔗 Find me as **404rajesh**: [Website](https://404rajesh.github.io) · [LinkedIn](https://www.linkedin.com/in/404rajesh) · [Hugging Face](https://huggingface.co/404rajesh) · [X (@_404rajesh)](https://x.com/_404rajesh) · [Instagram (@_404rajesh)](https://www.instagram.com/_404rajesh/)
 - 📫 Reach me at **mail.404rajesh@gmail.com**
 
 <br/>
